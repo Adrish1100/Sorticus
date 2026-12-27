@@ -85,32 +85,58 @@ It is also a deliberate showcase of what modern **vanilla web technologies** can
 | **Markup** | Semantic HTML5 — `main`, `nav`, `section`, `article`, `ol`, native `<dialog>` with Invoker Commands (`command` / `commandfor`) and a JavaScript fallback |
 | **Styling** | Hand-written CSS3 split into base, layout, components and animations · custom properties (design tokens) · Grid and Flexbox · fluid sizing with `clamp()` · native CSS nesting · `:has()` · scroll-snap · `backdrop-filter` · `@starting-style` · cross-document **View Transitions** |
 | **Behaviour** | Vanilla JavaScript (ES2020), no frameworks or libraries · Canvas 2D API (parchment image) · Web Share API · Web Storage API · HTMLAudioElement |
-| **Typography** | [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), [EB Garamond](https://fonts.google.com/specimen/EB+Garamond), [Astloch](https://fonts.google.com/specimen/Astloch), [Beau Rivage](https://fonts.google.com/specimen/Beau+Rivage), [Kalam](https://fonts.google.com/specimen/Kalam), [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand), [Handlee](https://fonts.google.com/specimen/Handlee), [Victor Mono](https://fonts.google.com/specimen/Victor+Mono) |
+| **Typography** | [Didot](https://fonts.google.com/specimen/Didot), [EB Garamond](https://fonts.google.com/specimen/Garamond), [Old English Text MT](https://fonts.google.com/specimen/Old+English+Text+MT), [Beau Rivage](https://fonts.google.com/specimen/Beau+Rivage), [Kalam](https://fonts.google.com/specimen/Kalam)|
 | **Icons** | [Material Symbols Outlined](https://fonts.google.com/icons) |
-| **Hosting** | Plain static files — works on GitHub Pages, Netlify, Vercel or any static host |
+| **Hosting** | Vercel |
 
 ## Project structure
 
 ```text
 Sorticus/
-├── index.html            # Home: introduction, house previews, profile setup
-├── houses.html           # The four houses
-├── quiz.html             # The sorting ceremony
-├── profile.html          # Result certificate + Peer Allocation Registry
 │
-├── Base-style.css        # Design tokens, base styles, typography
-├── Layout.css            # Page structure, fluid layout, registry carousel
-├── Components.css        # Buttons, dialog, quiz options, quotes
-├── Animations.css        # Keyframes and page transitions
+├── IMAGE/
+│   ├── JPG/
+│   │   ├── Ravenclaw-house-logo.jpg
+│   │   ├── Hufflepuff-house-logo.jpg
+│   │   ├── Slytherin-house-logo.jpg
+│   │   ├── Gryffindor-house-logo.jpg
+│   │   └── Hat-chequered.jpg
+│   │
+│   ├── WEBP/
+│   │   ├── Ravenclaw-house-logo.webp
+│   │   ├── Hufflepuff-house-logo.webp
+│   │   ├── Slytherin-house-logo.webp
+│   │   ├── Gryffindor-house-logo.webp
+│   │   └── Hat-chequered.webp
+│   │
+│   └── AVIF/
+│       ├── Ravenclaw-house-logo.avif
+│       ├── Hufflepuff-house-logo.avif
+│       ├── Slytherin-house-logo.avif
+│       ├── Gryffindor-house-logo.avif
+│       └── Hat-chequered.avif
 │
-├── main.js               # Shared settings, profile dialog, onboarding, music (load first)
-├── quizData.js           # The question bank (data only)
-├── quiz.js               # Quiz engine: questions, scoring, result
-├── profile.js            # Certificate, parchment export, registry
+├── CSS/
+│   ├── Base-style.css
+│   ├── Layout.css
+│   ├── Components.css
+│   └── Animations.css
 │
-└── *.jpg / *.mp3         # House crests, Sorting Hat image, background music
+├── MUSIC/
+│   ├── Harry-Potter Leaving Hogwarts.mp3
+│   └── Harry-Potter-Hedwig-theme.mp3
+│
+├── JS/
+│   ├── main.js
+│   ├── quiz.js
+│   ├── quizData.js
+│   └── profile.js
+│
+├── index.html
+├── houses.html
+├── quiz.html
+└── profile.html
 ```
-
 Scripts are plain (non-module) files and must be loaded in this order:
 
 | Page | Scripts |
