@@ -45,22 +45,22 @@
   const HOUSES = {
     gryffindor: {
       name: "Gryffindor",
-      crest: "Gryffindor-house-logo.jpg",
+      crest: "IMAGE/WEBP/Gryffindor-house-logo.webp",
       motto: "Bravery, courage and determination"
     },
     slytherin: {
       name: "Slytherin",
-      crest: "Slytherin-house-logo.jpg",
+      crest: "IMAGE/WEBP/Slytherin-house-logo.webp",
       motto: "Ambition, cunning and resourcefulness"
     },
     hufflepuff: {
       name: "Hufflepuff",
-      crest: "Hufflepuff-house-logo.jpg",
+      crest: "IMAGE/WEBP/Hufflepuff-house-logo.webp",
       motto: "Patience, loyalty and fairness"
     },
     ravenclaw: {
       name: "Ravenclaw",
-      crest: "Ravenclaw-house-logo.jpg",
+      crest: "IMAGE/WEBP/Ravenclaw-house-logo.webp",
       motto: "Wisdom, wit and intellect"
     }
   };
