@@ -620,9 +620,11 @@ figure{
 }
 
 .btn--primary{
-  background: oklch( from hsl( from gold h calc(s + 10) calc(l - 5)) l c h);
-  box-shadow:  0 0  10px  oklch( from hsl( from gold h calc(s + 10) calc(l - 5)) l c h);
-  color:contrast-color(oklch(from hsl( from gold h calc(s + 10) calc(l - 5)) l c h));
+  --i: oklch(from gold calc(l - 0.05) calc(c + 0.02) h);
+  background: var(--i);
+  box-shadow: 0 0 10px var(--i);
+  color: #111;
+  color: contrast-color(var(--i));
 }
 
 button.close-dialog{
