@@ -559,7 +559,6 @@ figure{
 }
 
 /* === BUTTON === */
-
 .parchment-actions{
     display:flex;
     justify-content:end;
@@ -570,7 +569,6 @@ figure{
     inline-size:100%;
     font-family:var(--font-garamond);
     button{
-    
         inline-size:fit-content;
         block-size:min-content;
         margin-inline:1em;
@@ -600,7 +598,6 @@ figure{
     padding-inline-end:2em;
 }
 
-/* === BUTTONS === */
 .action-btns{
     display:flex;
     flex-flow: row wrap;
@@ -616,24 +613,17 @@ figure{
     justify-content:space-between;
 }
 
-
-
 :is(.btn,.btn > .btn__icon){
     font-size:clamp(0.875em, 0.8em + 0.4vw, 1.125em);
     color:initial;
     box-shadow:unset;
 }
 
-
-
 .btn--primary{
-    
-    background: oklch( from hsl( from gold h calc(s + 10) calc(l - 5))l c h);
-    box-shadow:  0 0  10px  oklch( from hsl( from gold h calc(s + 10) calc(l - 5))l c h);
-    color:contrast-color(oklch(from hsl( from gold h calc(s + 10) calc(l - 5))l c h))
+  background: oklch( from hsl( from gold h calc(s + 10) calc(l - 5)) l c h);
+  box-shadow:  0 0  10px  oklch( from hsl( from gold h calc(s + 10) calc(l - 5)) l c h);
+  color:contrast-color(oklch(from hsl( from gold h calc(s + 10) calc(l - 5)) l c h));
 }
-
-
 
 button.close-dialog{
     justify-self:end;
