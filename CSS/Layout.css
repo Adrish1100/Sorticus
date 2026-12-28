@@ -137,7 +137,7 @@ details[open] summary::after {
   padding: 0 1rem 1rem;
 }
 
-[src^="Hat-chequered"] {
+[src*="Hat-chequered"] {
   filter:drop-shadow(0 0 clamp(2em,8vw,4em) hsl(from var(--primary) h s 30%));
   border: 3px solid hsl(from var(--primary) h s 50%);
   z-index:-1;
